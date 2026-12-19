@@ -432,7 +432,7 @@ button:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
      Sends only: the step reached, the time, her browser/device name and screen size.
      Hosted on Netlify: switch on the form email notification (see README). Using another service
      (Formspree, etc.)? paste its endpoint URL between the quotes below. */
-  var NOTIFY_URL = "";
+  var NOTIFY_URL = "https://formspree.io/f/moewnorg";
   var sent = {};
   function notify(ev) {
     if (sent[ev]) return; sent[ev] = 1;
